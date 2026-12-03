@@ -25,7 +25,7 @@ A marketing manager has asked for a comparison of sales in two assigned territor
 
 | File / Folder | Description |
 |---|---|
-| `amrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis _(in progress)_ |
+| `Mrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis _(in progress)_ |
 | `data/` or `*.csv` | Sample sales data provided for the project |
 | `README.md` | Project description (this file) |
 
