@@ -25,8 +25,7 @@ A marketing manager has asked for a comparison of sales in two assigned territor
 
 | File / Folder | Description |
 |---|---|
-| `Mrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis _(in progress)_ |
-| `data/` or `*.csv` | Sample sales data provided for the project |
+| `Mrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis |
 | `README.md` | Project description (this file) |
 
 ## Tools & Libraries
@@ -39,11 +38,15 @@ A marketing manager has asked for a comparison of sales in two assigned territor
 
 ## Project Status
 
-🚧 **In progress.** The repository is set up and the data has been downloaded. The analysis has started, and findings and recommendations will be added here when it is done.
-
+Finished 
 ## Key Findings
 
-_Coming soon._
+1. **Maryland is bigger; Massachusetts is growing faster**. Maryland earned $11.45M and Massachusetts $5.73M over 2022-2025, but since 2022 Massachusetts grew +147% and Maryland +41%. 
+2. **Maryland depends on one store**. North Harford earns 76% of Maryland's revenue, but it was the slowest-growing store in 2025 (+7.9%)
+3. **Massachusetts growth reaches every store**. All 18 stores grew at least 33% in 2025, and Worcester is the top store ($602K).
+4. **Technology and accessories bring in about 70% of revenue** in both territories, from only about 20% of transactions.
+5. **Textbooks are the only declinging category**. Maryland is down 19% in 2025 and the decline comes from North Harford. 
+6. **The rewards program is small**: about 10% of transactions, with members spending about the same as non members. 
 
 ## Video Demo
 
