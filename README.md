@@ -27,6 +27,8 @@ A marketing manager has asked for a comparison of sales in two assigned territor
 |---|---|
 | `Mrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis |
 | `README.md` | Project description (this file) |
+| `Mrapshtija_Capstone2_Presentation.pptx | Class Presentation |
+| `plt_charts` | All charts I created saved as .png files |
 
 ## Tools & Libraries
 
@@ -49,8 +51,8 @@ Finished
 6. **The rewards program is small**: about 10% of transactions, with members spending about the same as non members. 
 
 ## Video Demo
+https://yearuptemp-my.sharepoint.com/:v:/g/personal/amrapshtija_my_yearupunited_org/IQAvMp6n5V7yS4E2W4ZBbLuCAQkVsl9V_82Bb4bVrMdu5F0?e=61Z9VZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
-_Link to the 10-minute project walkthrough will be added here._
 
 ## Author
 
