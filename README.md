@@ -27,7 +27,7 @@ A marketing manager has asked for a comparison of sales in two assigned territor
 |---|---|
 | `Mrapshtija_sales_analysis.ipynb` | Main Jupyter Notebook with the full analysis |
 | `README.md` | Project description (this file) |
-| `Mrapshtija_Capstone2_Presentation.pptx | Class Presentation |
+| `Mrapshtija_Capstone2_Presentation.pptx` | Class Presentation |
 | `plt_charts` | All charts I created saved as .png files |
 
 ## Tools & Libraries
